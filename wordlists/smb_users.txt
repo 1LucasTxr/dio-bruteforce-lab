@@ -1,0 +1,6 @@
+# Usuários a preencher após enumeração real com enum4linux/rpcclient
+# Exemplo de formato (um usuário por linha):
+msfadmin
+service
+user
+postgres
